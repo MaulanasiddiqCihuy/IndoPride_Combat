@@ -1,0 +1,29 @@
+jawa_barat__gedung_putih|JAWA BARAT|GEDUNG PUTIH|24|37
+jawa_barat__kampung_timur|JAWA BARAT|KAMPUNG TIMUR|24|37
+jawa_barat__sawah_lembah|JAWA BARAT|SAWAH LEMBAH|80|31
+jawa_barat__tuguh_putih|JAWA BARAT|TUGUH PUTIH|120|31
+jawa_tengah__kaki_gunung|JAWA TENGAH|KAKI GUNUNG|24|37
+jawa_tengah__menara_merah|JAWA TENGAH|MENARA MERAH|24|37
+jawa_tengah__pantai_selatan|JAWA TENGAH|PANTAI SELATAN|24|37
+jawa_tengah__sawah_barundak|JAWA TENGAH|SAWAH BARUNDAK|24|37
+kota_cibadak__pasar_cibadak|KOTA CIBADAK|PASAR CIBADAK|24|37
+kota_cibadak__rumah_tua|KOTA CIBADAK|RUMAH TUA|24|37
+kota_cibadak__sungai_hulu|KOTA CIBADAK|SUNGAI HULU|24|37
+kota_cibadak__tepi_tebing|KOTA CIBADAK|TEPI TEBING|24|37
+kota_jakarta__gedung_pencakar|KOTA JAKARTA|GEDUNG PENCAKAR|24|37
+kota_jakarta__kampung_betawi|KOTA JAKARTA|KAMPUNG BETAWI|24|37
+kota_jakarta__stadion|KOTA JAKARTA|STADION|24|37
+kota_jakarta__tuguh_monas|KOTA JAKARTA|TUGUH MONAS|24|37
+kota_surakarta_solo__keraton|KOTA SURAKARTA (SOLO)|KERATON|24|37
+kota_surakarta_solo__kolam_taman|KOTA SURAKARTA (SOLO)|KOLAM TAMAN|24|37
+kota_surakarta_solo__pasar_gede|KOTA SURAKARTA (SOLO)|PASAR GEDE|24|37
+kota_surakarta_solo__persawahan_kota|KOTA SURAKARTA (SOLO)|PERSAWAHAN KOTA|24|37
+kota_surakarta__gang_sempit|KOTA SURAKARTA|GANG SEMPIT|64|37
+kota_surakarta__kampung_kota|KOTA SURAKARTA|KAMPUNG KOTA|64|37
+kota_surakarta__menara_suar|KOTA SURAKARTA|MENARA SUAR|64|37
+kota_surakarta__tuguh_tengah|KOTA SURAKARTA|TUGUH TENGAH|120|31
+kota_yogyakarta__candi_agung|KOTA YOGYAKARTA|CANDI AGUNG|24|37
+kota_yogyakarta__jalan_malioboro|KOTA YOGYAKARTA|JALAN MALIOBORO|24|37
+kota_yogyakarta__pantai_parangtritis|KOTA YOGYAKARTA|PANTAI PARANGTRITIS|24|37
+kota_yogyakarta__tuguh_putih|KOTA YOGYAKARTA|TUGUH PUTIH|120|31
+pratice_mode__kopdes|PRATICE MODE|KOPDES|60|50

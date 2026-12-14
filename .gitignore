@@ -1,0 +1,16 @@
+# Hasil kompilasi dan build (tidak boleh ada di repositori; JAR hanya di GitHub Releases)
+build/
+dist/
+out/
+testout/
+*.class
+*.jar
+# NetBeans / IDE
+nbproject/private/
+.idea/
+*.iml
+.vscode/
+# Pengaturan lokal & rahasia (jangan commit password database)
+db.properties
+*.log
+*.zip
