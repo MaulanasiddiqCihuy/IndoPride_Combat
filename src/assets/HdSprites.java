@@ -138,9 +138,17 @@ public class HdSprites {
     public static void draw(Graphics2D g, String id, String name, double x, double y, boolean flip,
                             double sx, double sy, double rot, float alpha) {
         Atlas a = get(id);
-        BufferedImage img = AssetManager.image(a.base + name + ".png");
+                BufferedImage img = AssetManager.image(a.base + name + ".png");
+        if (img == null) img = AssetManager.image(a.base + name + "w.png");   // cadangan: s1_6 -> s1_6w
         int[] an = a.anchors.get(name);
         if (img == null || an == null) return;
+        // ATRIBUSI AI (Claude): frame yang ukurannya jauh lebih besar dari titik pijak di atlas (mis. s1_* Mulyono
+        // 850x1200 px padahal atlas dibuat untuk ~140x200 px) diperkecil otomatis dan dipijakkan di tengah-bawah.
+        if (img.getHeight() > an[1] * 2) {
+            double r = an[1] / (double) img.getHeight();
+            SpriteCache.draw(g, img, img.getWidth() / 2.0, img.getHeight(), x, y, flip, a.draw, sx * r, sy * r, rot, alpha);
+            return;
+        }
         SpriteCache.draw(g, img, an[0], an[1], x, y, flip, a.draw, sx, sy, rot, alpha);
     }
 }
