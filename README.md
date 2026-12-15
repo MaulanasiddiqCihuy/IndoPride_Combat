@@ -36,7 +36,7 @@ Seluruh permainan digambar dengan **Java2D** tanpa game engine. Akun dan papan s
 | 🤖 **VS Computer** | Lawan AI dengan 4 tingkat: Mudah, Sedang, Sulit, Ahli |
 | 👥 **1 vs 1** | Dua pemain di satu keyboard |
 | 🥋 **Latihan** | Mencoba jurus karakter |
-| 🗺️ **Petualangan** | Menjelajahi peta, mengalahkan bos tikus, mendapat EXP |
+| 🗺️ **Petualangan** | Menjelajahi peta, mengalahkan bos tikus, mendapat EXP + Karakter |
 | 🛡️ **Bertahan** | Gelombang tanpa akhir, pilih 1 dari 3 peningkatan tiap babak (dibuka dari Papan Skor) |
 
 ### 🧑‍🤝‍🧑 Karakter dan Skill
